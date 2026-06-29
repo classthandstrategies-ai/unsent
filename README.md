@@ -105,7 +105,7 @@ Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## License
 
-[MIT](LICENSE) — © 2026 [Your Name] _(update the holder name in `LICENSE`)_.
+[MIT](LICENSE) — © 2026 classthandstrategies-ai
 
 ## Credits
 

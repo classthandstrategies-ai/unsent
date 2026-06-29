@@ -3,9 +3,7 @@
 A private, fully-local PWA for writing the letters you never sent — for closure, not delivery.
 
 [![CI](https://github.com/classthandstrategies-ai/unsent/actions/workflows/ci.yml/badge.svg)](https://github.com/classthandstrategies-ai/unsent/actions/workflows/ci.yml)
-<!-- TODO: Vercel deploy badge — replace after first deploy -->
-
-[![Vercel](https://img.shields.io/badge/vercel-TODO-black?logo=vercel)](TODO)
+[![Vercel](https://img.shields.io/badge/vercel-deployed-black?logo=vercel)](https://unsent-gamma.vercel.app)
 
 ## Screenshot
 
@@ -13,9 +11,7 @@ A private, fully-local PWA for writing the letters you never sent — for closur
 
 ## Live demo
 
-<!-- TODO: replace with the real deployed URL after deploy -->
-
-TODO — live demo link coming soon.
+[https://unsent-gamma.vercel.app](https://unsent-gamma.vercel.app)
 
 ## Features
 

@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dev-dist/
+
+# vercel
+.vercel/
+
+# environment files (never commit real secrets; .env.example is intentionally tracked)
+.env
+.env.local
+.env.*.local
+
+# os
+.DS_Store
+
+# logs
+*.log
+
+# editors
+.vscode/
+.idea/
+
+# test coverage
+coverage/
